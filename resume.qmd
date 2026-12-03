@@ -3,7 +3,9 @@ layout: cv
 title: Isaac Newtons's CV
 ---
 # Luc Comeau
-Physicist, Mathematician, Cambridge professor.
+
+I'm the greatest!!!!
+
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
@@ -11,9 +13,11 @@ Physicist, Mathematician, Cambridge professor.
 </div>
 
 
-## Currently
+## Classes
 
-Standing on the shoulders of giants
+- DS 250  kdurfh gkdufjhg keurtgh ekrugyh keurgh slkerugr hlkserugh klserugh lkseruhgklseurg 
+- CSE 351 sd,kfjgbv sdk,fugh bsekljugyrh seklrug hseklrug hsekrlug hserklu hsekrlug hserkluh sklerugh kslerugh klserugh klserugh lkserugh slekruh 
+
 
 ### Specialized in
 
