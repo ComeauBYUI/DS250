@@ -1,6 +1,6 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Luc Comeau's CV
 ---
 # Luc Comeau
 
@@ -15,8 +15,18 @@ I'm the greatest!!!!
 
 ## Classes
 
-- DS 250  kdurfh gkdufjhg keurtgh ekrugyh keurgh slkerugr hlkserugh klserugh lkseruhgklseurg 
-- CSE 351 sd,kfjgbv sdk,fugh bsekljugyrh seklrug hseklrug hsekrlug hserklu hsekrlug hserkluh sklerugh kslerugh klserugh klserugh lkserugh slekruh 
+- **DS 250**  
+  1. kdurfh gkdufjhg keurtgh ekrugyh keurgh slkerugr hlkserugh klserugh lkseruhgklseurg 
+  2. sdkfug hskerufgh skerug hkserg 
+  3. sdfg kusdhre gkushergkusehr gser 
+  4. drthkl uidrtkhgudhrt gkusher gfsre 
+  5. xdfgh dfgh dfg
+- **CSE 351** 
+  - sd,kfjgbv sdk,fugh bsekljugyrh seklrug hseklrug hsekrlug hserklu hsekrlug hserkluh sklerugh kslerugh klserugh klserugh lkserugh slekruh 
+  - sdlfuig nksdufhg kseruyhg kseurhg serg 
+  - sdkfug hskerug hskerugh 
+  - sdkfug hsekruhg skerugh kserugh skeurgh kseurghser
+- 
 
 
 ### Specialized in
